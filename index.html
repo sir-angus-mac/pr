@@ -363,6 +363,58 @@
       color: #111827;
       font-size: 1.02em;
     }
+
+    /* --- 5. Research Floating Light-Golden Card Section --- */
+    .research-card {
+      margin-top: clamp(46px, 6.5vw, 72px);
+      background: linear-gradient(180deg, #fffdf5 0%, #fcf3d4 100%);
+      border-radius: 16px;
+      padding: clamp(24px, 4vw, 40px);
+      border: 3px solid rgba(212, 168, 55, 0.55); /* Thicker golden border */
+      box-shadow:
+        0 12px 30px rgba(175, 130, 25, 0.14),
+        0 4px 12px rgba(0, 0, 0, 0.05);
+      font-family: var(--font-jiko);
+    } 
+
+    .research-gif-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: clamp(22px, 3.5vw, 32px);
+    }
+
+    .research-gif-wrapper img {
+      display: block;
+      width: 100%;
+      max-width: 560px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .research-text-wrapper p {
+      font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+      line-height: 2.0;
+      color: #38404a;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+
+    .research-text-wrapper p:last-child {
+      margin-bottom: 0;
+    }
+
+    .research-link {
+      color: var(--brand-blue);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: opacity 0.2s ease;
+    }
+
+    .research-link:hover {
+      opacity: 0.75;
+    }
   </style>
 </head>
 <body id="top">
@@ -451,7 +503,35 @@
         この柔軟な発想力と具現化する力を活かし、国籍や言語の壁を越えて、誰でも直感的に熱中できるゲーム制作を通じて御社に貢献したいと考えております。
       </p>
     </section>
-  </div>
+
+    <!-- 5. Research Showcase Section (Light Golden Floating Card) -->
+    <section class="research-card" id="research-section">
+      <div class="research-gif-wrapper">
+        <img src="demo_video.gif" alt="ギター押弦位置検出デモ動画" />
+      </div>
+
+      <div class="research-text-wrapper">
+        <p>
+          現在、早稲田大学大学院 基幹理工学研究科にて音声・音響関連の研究をしております。
+        </p>
+        <p>
+          世界で初めてC++をベースに、PythonとTensorFlowによる機械学習を組み込んでギターの押弦位置を検出するプログラムを開発しています。
+        </p>
+        <p>
+          振動している弦や弦の位置を高精度で検出するための改良に取り組んでおり、将来的にはギターコードをピアノコードに変換する「コード翻訳機」の実現を目指しています。
+        </p>
+        <p>
+          このプログラムは演奏者のデータ入力が必要なため、トレーニングに約30分かかります。そして、演奏者がギターピックを使用して各音を実際に演奏する必要があります。
+        </p> 
+        <p>
+          詳細は、<a href="https://lnkd.in/p/gkFENgb8" target="_blank" rel="noopener noreferrer" class="research-link">LinkedIn</a>のフル動画をご覧ください。
+        </p>
+        <p>
+          この研究成果が高く評価され、今年度の「日本音響学会 第32回学生優秀発表賞」を受賞いたしました。
+        </p>
+      </div>
+    </section>
+  </div> <!-- End of .container -->
 
   <script>
     /* =====================================================================
